@@ -1,8 +1,4 @@
 #!/usr/bin/env python3
-# MomichiStation - deja lista la configuracion de Mednafen
-# (~/.mednafen/mednafen.cfg): pantalla completa, guardado automatico y los
-# botones de cada consola asignados a las teclas que manda control_momichi.py.
-# Se puede correr las veces que sea; solo cambia estas lineas.
 
 import os
 
